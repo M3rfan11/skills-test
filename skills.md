@@ -1,6 +1,6 @@
 --- 
 name : pr-description 
-descritpion : Writes pull request descriptions. Use when create a PR, Writing a PR, or when the user asks to summarize changes for a pull request.
+description : Writes pull request descriptions. Use when create a PR, Writing a PR, or when the user asks to summarize changes for a pull request.
 ---
 
 When writing a PR description:
